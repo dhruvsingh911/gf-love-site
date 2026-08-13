@@ -1,0 +1,19 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100vh;font-family:Arial,sans-serif;background:linear-gradient(135deg,#ff416c,#ff4b2b);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.container{width:100%;padding:20px}
+.card{width:min(420px,100%);margin:auto;background:rgba(255,255,255,.97);border-radius:30px;padding:45px 25px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.25);animation:appear .7s ease}
+.emoji{font-size:75px;margin-bottom:15px;animation:heartbeat 1.5s infinite}
+h1{color:#333;font-size:32px;margin-bottom:12px}
+#subtitle{color:#777;font-size:16px;margin-bottom:30px}
+.buttons{display:flex;justify-content:center;gap:15px}
+button{border:0;padding:14px 28px;border-radius:50px;font-size:17px;font-weight:bold;cursor:pointer;transition:transform .2s,box-shadow .2s}
+#yesBtn{background:#ff3366;color:white;box-shadow:0 8px 20px rgba(255,51,102,.35)}
+#yesBtn:hover{transform:scale(1.08)}
+#noBtn{background:#eee;color:#444}
+#noBtn:hover{transform:scale(1.05)}
+#reason{min-height:50px;margin-top:25px;color:#ff3366;font-size:17px;font-weight:bold;line-height:1.5}
+.heart{position:absolute;bottom:-50px;font-size:25px;animation:floatHeart linear forwards;pointer-events:none}
+@keyframes appear{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:scale(1)}}
+@keyframes heartbeat{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+@keyframes floatHeart{from{transform:translateY(0) rotate(0);opacity:1}to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+@media(max-width:500px){.card{padding:40px 20px}h1{font-size:27px}.emoji{font-size:65px}button{padding:13px 23px;font-size:15px}}
